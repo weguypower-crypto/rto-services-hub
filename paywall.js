@@ -46,6 +46,7 @@
   }
   var CTA="display:block;width:100%;padding:16px 0;border:none;border-radius:14px;background:linear-gradient(135deg,#ff2fb3,#7b2ff7);color:#fff;font-size:16px;font-weight:800;text-align:center;box-shadow:0 6px 24px rgba(255,47,179,.45);cursor:pointer;margin-top:20px;";
   var SUB="display:block;text-align:center;margin-top:13px;color:#b39dc7;font-size:13px;text-decoration:underline;cursor:pointer;background:none;border:none;width:100%;";
+  var BADGE='<span style="display:inline-block;background:#3d163a;color:#ff8fd0;font-size:10px;font-weight:800;letter-spacing:.6px;padding:3px 10px;border-radius:20px;">';
   var ROW="background:#221335;border-radius:12px;padding:11px 13px;margin-bottom:9px;font-size:13px;display:flex;gap:9px;align-items:center;text-align:left;";
   function comingSoon(){
     var c=sheet(
