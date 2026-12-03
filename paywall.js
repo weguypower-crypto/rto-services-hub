@@ -1,6 +1,6 @@
 /* RTO Services Hub - paywall screens (v11, user directive Dec 3: "OK ADD THESE IN APP").
    Four screens, matching the approved mockups: M1 daily limit (5 free service
-   lookups/day), M2 plan picker, M3 Plus features, M4 Rs 9 Day Pass.
+   service opens/day), M2 plan picker, M3 Plus features, M4 Rs 9 Day Pass.
    ALL paid CTAs are DORMANT ("coming soon") until Cashfree goes live - no payment
    is taken and nothing claims otherwise. The ad unlock here is the same honest
    tap-to-unlock as 1-adgate.js: tap opens the sponsor link, no verified view.
@@ -66,6 +66,7 @@
       '<div style="'+ROW+'"><b style="color:#ffd166">✓</b> '+T("Unlimited vehicle lookups all day","ദിവസം മുഴുവൻ പരിധിയില്ലാത്ത വാഹന lookup")+'</div>'+
       '<div style="'+ROW+'"><b style="color:#ffd166">✓</b> '+T("No ad gate for 24 hours","24 മണിക്കൂർ ad gate ഇല്ല")+'</div>'+
       '<div style="'+ROW+'"><b style="color:#ffd166">✓</b> '+T("All forms &amp; letters unlocked","എല്ലാ ഫോമുകളും കത്തുകളും അൺലോക്ക്")+'</div>'+
+      '<div style="margin-top:14px;">'+BADGE+T("Coming soon — not on sale yet","ഉടൻ വരുന്നു — ഇതുവരെ വിൽപ്പനയ്ക്കല്ല")+'</span></div>'+
       '<button style="'+CTA+'" data-pay="1">'+T("Get Day Pass · ₹9","ഡേ പാസ് എടുക്കൂ · ₹9")+'</button>'+
       '<button style="'+SUB+'" data-back="1">'+T("or continue free with ads","അല്ലെങ്കിൽ ads-ഓടെ സൗജന്യമായി തുടരൂ")+'</button>');
     c.querySelector("[data-pay]").addEventListener("click",comingSoon);
@@ -80,8 +81,9 @@
       '<div style="'+ROW+'"><b style="color:#ffd166">✓</b> '+T("Save all your family vehicles in one place","കുടുംബത്തിലെ എല്ലാ വാഹനങ്ങളും ഒരിടത്ത് സേവ് ചെയ്യൂ")+'</div>'+
       '<div style="'+ROW+'"><b style="color:#ffd166">✓</b> '+T("Download filled RTO forms &amp; letters","പൂരിപ്പിച്ച RTO ഫോമുകളും കത്തുകളും ഡൗൺലോഡ് ചെയ്യൂ")+'</div>'+
       '<div style="'+ROW+'"><b style="color:#ffd166">✓</b> '+T("No ad gate, unlimited lookups","ad gate ഇല്ല, പരിധിയില്ലാത്ത lookup")+'</div>'+
-      '<button style="'+CTA+'" data-pay="1">'+T("Unlock Plus · ₹149/yr","Plus അൺലോക്ക് · ₹149/വർഷം")+'</button>'+
-      '<div style="text-align:center;color:#b39dc7;font-size:12px;margin-top:10px;">'+T("First month free · cancel anytime","ആദ്യ മാസം സൗജന്യം · എപ്പോൾ വേണമെങ്കിലും നിർത്താം")+'</div>');
+      '<div style="margin-top:14px;">'+BADGE+T("Coming soon — not on sale yet","ഉടൻ വരുന്നു — ഇതുവരെ വിൽപ്പനയ്ക്കല്ല")+'</span></div>'+
+      '<button style="'+CTA+'" data-pay="1">'+T("Get Plus · ₹149/year","Plus എടുക്കൂ · ₹149/വർഷം")+'</button>'+
+      '<div style="text-align:center;color:#b39dc7;font-size:12px;margin-top:10px;">'+T("Planned plan · no payment in this build","പ്ലാൻ ചെയ്തത് · ഈ ബിൽഡിൽ പേയ്‌മെന്റില്ല")+'</div>');
     c.querySelector("[data-pay]").addEventListener("click",comingSoon);
   }
   /* ---------- M2: plan picker ---------- */
@@ -90,14 +92,14 @@
     var hot="border:2px solid #ff2fb3;background:#2a1545;box-shadow:0 8px 28px rgba(255,47,179,.3);";
     var c=sheet(
       '<div style="font-size:21px;font-weight:800;">'+T("Choose your plan","നിങ്ങളുടെ പ്ലാൻ തിരഞ്ഞെടുക്കൂ")+'</div>'+
-      '<div style="color:#b39dc7;font-size:12px;margin:6px 0 18px;">'+T("First month free on every plan · cancel anytime","എല്ലാ പ്ലാനിലും ആദ്യ മാസം സൗജന്യം · എപ്പോൾ വേണമെങ്കിലും നിർത്താം")+'</div>'+
-      '<button style="'+card+'" data-pay="1"><span><b style="font-size:15px">Starter</b><span style="display:block;color:#b39dc7;font-size:11px;margin-top:2px;">'+T("No ads · unlimited lookups","Ads ഇല്ല · പരിധിയില്ലാത്ത lookup")+'</span></span><span style="text-align:right"><b style="font-size:18px">₹49</b><span style="display:block;color:#ffd166;font-size:10px">'+T("/year","/വർഷം")+'</span></span></button>'+
-      '<button style="'+card+hot+'" data-pay="1"><span style="position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#ff2fb3,#7b2ff7);font-size:9px;font-weight:800;letter-spacing:1px;padding:4px 12px;border-radius:20px;">'+T("MOST POPULAR","ഏറ്റവും ജനപ്രിയം")+'</span><span><b style="font-size:15px">Plus</b><span style="display:block;color:#b39dc7;font-size:11px;margin-top:2px;">'+T("Starter + reminders + forms","Starter + റിമൈൻഡറുകൾ + ഫോമുകൾ")+'</span></span><span style="text-align:right"><b style="font-size:18px">₹149</b><span style="display:block;color:#ffd166;font-size:10px">'+T("≈ ₹12/month","≈ ₹12/മാസം")+'</span></span></button>'+
-      '<button style="'+card+'" data-pay="1"><span><b style="font-size:15px">Family</b><span style="display:block;color:#b39dc7;font-size:11px;margin-top:2px;">'+T("Plus for 5 family vehicles","5 കുടുംബ വാഹനങ്ങൾക്ക് Plus")+'</span></span><span style="text-align:right"><b style="font-size:18px">₹299</b><span style="display:block;color:#ffd166;font-size:10px">'+T("/year","/വർഷം")+'</span></span></button>'+
-      '<button style="'+CTA+'" data-pay="1">'+T("Start Free Month · Plus","ഫ്രീ മാസം തുടങ്ങൂ · Plus")+'</button>'+
+      '<div style="margin:6px 0 14px;">'+BADGE+T("Coming soon — plans are not on sale yet","ഉടൻ വരുന്നു — പ്ലാനുകൾ ഇതുവരെ വിൽപ്പനയ്ക്കല്ല")+'</span>'+'<div style="color:#b39dc7;font-size:12px;margin-top:8px;">'+T("All prices per year","എല്ലാ വിലയും വാർഷികം")+'</div></div>'+
+      '<button style="'+card+'" data-pay="1"><span><b style="font-size:15px">Starter</b><span style="display:block;color:#b39dc7;font-size:11px;margin-top:2px;">'+T("No ads · unlimited lookups","Ads ഇല്ല · പരിധിയില്ലാത്ത lookup")+'</span></span><span style="text-align:right"><b style="font-size:18px">₹49</b><span style="display:block;color:#ffd166;font-size:10px">'+T("/year","/വർഷം")+'</span><span style="display:block;color:#ff8fd0;font-size:9px;font-weight:700">'+T("coming soon","ഉടൻ")+'</span></span></button>'+
+      '<button style="'+card+hot+'" data-pay="1"><span style="position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#ff2fb3,#7b2ff7);font-size:9px;font-weight:800;letter-spacing:1px;padding:4px 12px;border-radius:20px;">'+T("COMING SOON","ഉടൻ വരുന്നു")+'</span><span><b style="font-size:15px">Plus</b><span style="display:block;color:#b39dc7;font-size:11px;margin-top:2px;">'+T("Starter + reminders + forms","Starter + റിമൈൻഡറുകൾ + ഫോമുകൾ")+'</span></span><span style="text-align:right"><b style="font-size:18px">₹149</b><span style="display:block;color:#ffd166;font-size:10px">'+T("₹149/year","₹149/വർഷം")+'</span></span></button>'+
+      '<button style="'+card+'" data-pay="1"><span><b style="font-size:15px">Family</b><span style="display:block;color:#b39dc7;font-size:11px;margin-top:2px;">'+T("Plus for 5 family vehicles","5 കുടുംബ വാഹനങ്ങൾക്ക് Plus")+'</span></span><span style="text-align:right"><b style="font-size:18px">₹299</b><span style="display:block;color:#ffd166;font-size:10px">'+T("/year","/വർഷം")+'</span><span style="display:block;color:#ff8fd0;font-size:9px;font-weight:700">'+T("coming soon","ഉടൻ")+'</span></span></button>'+
+      '<button style="'+CTA+'" data-pay="1">'+T("Get Plus · ₹149/year","Plus എടുക്കൂ · ₹149/വർഷം")+'</button>'+
       '<button style="'+SUB+'" data-feat="1">'+T("See all Plus features","എല്ലാ Plus ഫീച്ചറുകളും കാണൂ")+'</button>'+
       '<button style="'+SUB+'" data-day="1">'+T("Need just one day? ₹9 Day Pass","ഒരു ദിവസം മതി എന്നോ? ₹9 ഡേ പാസ്")+'</button>'+
-      '<div style="text-align:center;color:#8a7575;font-size:11px;margin-top:10px;">'+T("Free tier: full app with ads, "+FREE_LIMIT+" lookups/day","ഫ്രീ ടയർ: ads-ഓടെ full ആപ്പ്, ദിവസം "+FREE_LIMIT+" lookup")+'</div>');
+      '<div style="text-align:center;color:#8a7575;font-size:11px;margin-top:10px;">'+T("Free tier: full app with ads, "+FREE_LIMIT+" service opens a day (preview meter)","ഫ്രീ ടയർ: ads-ഓടെ full ആപ്പ്, ദിവസം "+FREE_LIMIT+" സർവീസ് ഓപ്പൺ (പ്രിവ്യൂ മീറ്റർ)")+'</div>');
     c.querySelectorAll("[data-pay]").forEach(function(b){b.addEventListener("click",comingSoon);});
     c.querySelector("[data-feat]").addEventListener("click",function(){closeAll();showFeatures();});
     c.querySelector("[data-day]").addEventListener("click",function(){closeAll();showDayPass();});
@@ -106,12 +108,12 @@
   function showLimit(){
     if(open.length)return;
     var c=sheet(
-      '<div style="width:130px;height:130px;border-radius:50%;margin:6px auto 16px;background:conic-gradient(#ff2fb3 0 100%,#2c1a44 0);display:flex;align-items:center;justify-content:center;"><div style="width:114px;height:114px;border-radius:50%;background:#160a24;display:flex;flex-direction:column;align-items:center;justify-content:center;"><b style="font-size:30px">'+FREE_LIMIT+'/'+FREE_LIMIT+'</b><span style="font-size:10px;color:#b39dc7">'+T("free lookups used","ഫ്രീ lookup ഉപയോഗിച്ചു")+'</span></div></div>'+
+      '<div style="width:130px;height:130px;border-radius:50%;margin:6px auto 16px;background:conic-gradient(#ff2fb3 0 100%,#2c1a44 0);display:flex;align-items:center;justify-content:center;"><div style="width:114px;height:114px;border-radius:50%;background:#160a24;display:flex;flex-direction:column;align-items:center;justify-content:center;"><b style="font-size:30px">'+FREE_LIMIT+'/'+FREE_LIMIT+'</b><span style="font-size:10px;color:#b39dc7">'+T("free service opens used","ഫ്രീ സർവീസ് ഓപ്പൺ ഉപയോഗിച്ചു")+'</span></div></div>'+
       '<div style="font-size:21px;font-weight:800;margin-bottom:8px;">'+T("Daily free limit reached","ദിവസേനയുള്ള ഫ്രീ പരിധി കഴിഞ്ഞു")+'</div>'+
       '<div style="color:#b39dc7;font-size:13px;line-height:1.55;">'+T("Go Plus for unlimited vehicle lookups, reminders and no ad gate.","പരിധിയില്ലാത്ത lookup, റിമൈൻഡറുകൾ, ad gate ഇല്ലാതിരിക്കാൻ Plus എടുക്കൂ.")+'<br><b style="color:#fff">₹149/'+T("yr","വർഷം")+' · '+T("less than 50p/day","ദിവസം 50p-യിൽ താഴെ")+'</b></div>'+
-      '<div style="display:inline-block;background:#ffd166;color:#3a2a00;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;margin-top:10px;">'+T("FIRST MONTH FREE","ആദ്യ മാസം സൗജന്യം")+'</div>'+
-      '<button style="'+CTA+'" data-pay="1">'+T("Start Free Month · Plus","ഫ്രീ മാസം തുടങ്ങൂ · Plus")+'</button>'+
-      '<button style="'+SUB+'" data-ad="1">'+T("or tap an ad open for 3 more hours","അല്ലെങ്കിൽ ഒരു ad തുറന്ന് 3 മണിക്കൂർ കൂടി")+'</button>');
+      '<div style="display:inline-block;background:#ffd166;color:#3a2a00;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;margin-top:10px;">'+T("PLUS COMING SOON","PLUS ഉടൻ വരുന്നു")+'</div>'+
+      '<button style="'+CTA+'" data-pay="1">'+T("Get Plus · ₹149/year","Plus എടുക്കൂ · ₹149/വർഷം")+'</button>'+
+      '<button style="'+SUB+'" data-ad="1">'+T("or tap an ad to keep going 3 more hours (resets today's count)","അല്ലെങ്കിൽ ഒരു ad ടാപ്പ് ചെയ്ത് 3 മണിക്കൂർ കൂടി തുടരൂ (ഇന്നത്തെ എണ്ണം പൂജ്യമാകും)")+'</button>');
     c.querySelector("[data-pay]").addEventListener("click",comingSoon);
     c.querySelector("[data-ad]").addEventListener("click",openAdUnlock);
   }
